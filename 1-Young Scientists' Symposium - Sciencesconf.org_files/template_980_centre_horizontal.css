@@ -1,0 +1,6 @@
+@charset "utf-8";
+
+
+/* largeur et position du site dans la page */
+.site_position  { /*margin:auto;*/ }
+.largeur_page 	{ width:980px; margin:auto;}

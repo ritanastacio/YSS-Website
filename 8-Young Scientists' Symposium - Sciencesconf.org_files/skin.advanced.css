@@ -1,0 +1,15 @@
+@charset "utf-8";
+body { background: #efdced  url(fond.png) fixed no-repeat  0 0 ; }
+body { color: #000000 ; font-family: Tahoma, Geneva, sans-serif ; font-size:14px;}
+.template_color { color: #efdced ; }
+.template_border_color { border-color: #3e69b1 ; }
+.template_backgroundcolor  { color: #3e69b1 ; }
+.titre { color: #000000 ; }
+.titre { text-transform: uppercase; color:#3e69b1; font-size: 14px;} 
+.menu_niveau_1_on 	{ background-color:#3e69b1; color:#000; }
+.formcontent .titre { text-transform: none; color:inherit; font-size:14px;}
+#template_header a	{ color:#3e69b1 }
+#template_header	{ color:#3e69b1; }
+div#mainmenu ul li a {
+    font-weight: bold;
+}
